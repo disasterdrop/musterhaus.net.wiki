@@ -1,0 +1,9 @@
+- Kataloge
+- Häuser
+  - Listen
+  - Detail-Seiten
+  - Merkliste
+- Baufirmen
+  - Listen
+  - Detail-Seiten
+- Musterhausparks
